@@ -45,7 +45,7 @@ redirect_from:
     <h2 id="collaborations-title">Research experience</h2>
     <p>At Princeton, I test when generated images help a vision-language model reason. At Michigan, I developed HintFlow with <a href="https://leiying.engin.umich.edu/post-docs-students/">Lei Ying</a> to train a small model to give useful hints to a larger one.</p>
     <p><a href="https://lsa.umich.edu/math/people/postdoc-faculty/gbarkley.html">Grant Barkley</a>, a postdoctoral assistant professor at Michigan, advised our work on translation-invariant total orders (TITOs). We built a SageMath package, and our <a href="https://arxiv.org/abs/2607.11709">paper</a> is under review at FPSAC 2027.</p>
-    <p>In Shai Revzen’s <a href="https://www.birds.eecs.umich.edu/">BIRDs Lab</a>, I ran long MuJoCo simulations for <a href="https://iopscience.iop.org/article/10.1088/1748-3190/ae9261/pdf"><i>Contact Sensing Hexapod</i></a>.</p>
+    <p>In Shai Revzen’s <a href="https://www.birds.eecs.umich.edu/">BIRDs Lab</a>, I ran long MuJoCo simulations for <a href="https://iopscience.iop.org/article/10.1088/1748-3190/ae9261/pdf"><i>Contact Sensing Hexapod</i></a> and released our <a href="https://deepblue.lib.umich.edu/data/concern/data_sets/db78td201?locale=en">dataset for <i>Walking on Rough Terrain with Any Number of Legs</i></a> on Deep Blue.</p>
     <a class="text-link" href="{{ '/files/Yifan_Jing_Research_Resume.pdf' | relative_url }}">Full CV (PDF) <span aria-hidden="true">→</span></a>
   </section>
   <section id="selected-honors" aria-labelledby="honors-title">
