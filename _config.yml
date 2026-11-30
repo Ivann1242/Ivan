@@ -87,9 +87,15 @@ publication_category:
   books:
     title: 'Books'
   manuscripts:
-    title: 'Preprints'    
+    title: 'Preprints'
   conferences:
     title: 'Conference Papers'
+  in_preparation:
+    title: 'Manuscripts in preparation'
+  reports:
+    title: 'Open problem reports'
+  datasets:
+    title: 'Research datasets'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews

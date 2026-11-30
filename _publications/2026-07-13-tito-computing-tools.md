@@ -9,6 +9,7 @@ venue: 'arXiv preprint'
 review_status: 'Under review at FPSAC 2027'
 authors: [Yifan Jing, Emma Yicheng Lou, Shaotian Sun, Yuxuan Wu]
 paperurl: 'https://arxiv.org/abs/2607.11709'
+resource_label: 'arXiv:2607.11709'
 citation: 'Yifan Jing, Emma Yicheng Lou, Shaotian Sun, Yuxuan Wu. (2026). &quot;Computing Tools for Translation-Invariant Total Orders.&quot; <i>arXiv preprint</i> arXiv:2607.11709.'
 ---
 

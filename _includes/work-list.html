@@ -11,12 +11,13 @@
           {% if entry.period %}<span>{{ entry.period }}</span>{% else %}<time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%Y' }}</time>{% endif %}
         </div>
         <div class="work-body">
-          <h{{ include.level | default: 2 }} class="work-title"><a href="{{ entry.url | relative_url }}">{{ entry.short_title | default: entry.title | escape }} <span class="work-arrow" aria-hidden="true">→</span></a></h{{ include.level | default: 2 }}>
+          <h{{ include.level | default: 2 }} class="work-title"><a href="{{ entry.redirect_to | default: entry.url | relative_url | escape }}">{{ entry.short_title | default: entry.title | escape }} <span class="work-arrow" aria-hidden="true">→</span></a></h{{ include.level | default: 2 }}>
           {% if entry.authors %}<p class="byline">{{ entry.authors | join: ', ' }}</p>{% endif %}
           {% if entry.type %}<p class="byline">{{ entry.type }}</p>{% endif %}
           {% if entry.review_status %}<p class="byline">{{ entry.review_status }}</p>{% endif %}
           {% if entry.excerpt %}<div class="work-summary">{{ entry.excerpt | markdownify }}</div>{% endif %}
-          {% if entry.paperurl %}<a class="text-link" href="{{ entry.paperurl }}">Read paper <span aria-hidden="true">↗</span></a>{% endif %}
+          {% assign resource = entry.resource_url | default: entry.paperurl %}
+          {% if resource %}<a class="text-link" href="{{ resource | escape }}">{{ entry.resource_label | default: 'Read paper' | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
         </div>
       </div>
     </article>
