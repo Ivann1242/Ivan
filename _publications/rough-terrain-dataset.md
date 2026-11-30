@@ -1,6 +1,6 @@
 ---
 title: 'Dataset for “Walking on Rough Terrain with Any Number of Legs”'
-category: datasets
+category: software
 period: '2026'
 venue: Deep Blue Data
 authors: [Shai Revzen, Zhuoyang Chen, Yifan Jing, Xinyuan Wang]

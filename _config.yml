@@ -90,6 +90,8 @@ publication_category:
     title: 'Preprints'
   conferences:
     title: 'Conference Papers'
+  software:
+    title: 'Software'
   in_preparation:
     title: 'Manuscripts in preparation'
   reports:
