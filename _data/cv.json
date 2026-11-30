@@ -51,8 +51,7 @@
       "endDate": "2026-04",
       "summary": "Advised by Grant Barkley, Postdoctoral Assistant Professor of Mathematics.",
       "highlights": [
-        "Developed algorithms to compare orders through their inversion sets and compute joins using weighted paths. Released the SageMath implementation, TITO_Explore, with my coauthors.",
-        "Our paper is under review at FPSAC 2027."
+        "Developed algorithms to compare orders through their inversion sets and compute joins using weighted paths. Released the SageMath implementation, TITO_Explore, with my coauthors."
       ]
     },
     {
@@ -160,14 +159,14 @@
   "publications": [
     {
       "name": "Manuscript on image generation for visual reasoning",
-      "publisher": "Under review at ICLR 2027",
+      "publisher": "arXiv preprint",
       "releaseDate": "2026",
       "website": "",
       "summary": "Joint first author."
     },
     {
       "name": "Computing Tools for Translation-Invariant Total Orders",
-      "publisher": "arXiv preprint · Under review at FPSAC 2027",
+      "publisher": "arXiv preprint",
       "releaseDate": "2026-07-13",
       "website": "https://arxiv.org/abs/2607.11709",
       "summary": "Yifan Jing, Emma Yicheng Lou, Shaotian Sun, and Yuxuan Wu. Algorithms for comparing translation-invariant total orders and computing their joins."
@@ -210,7 +209,7 @@
       "category": "portfolio",
       "date": "2025-11-01",
       "url": "https://lsa.umich.edu/math/undergraduates/research-and-career-opportunities/research/LoGM/projects.html",
-      "description": "Advised by Grant Barkley, our team built SageMath tools for translation-invariant total orders. The paper is under review at FPSAC 2027."
+      "description": "Advised by Grant Barkley, our team built SageMath tools for translation-invariant total orders."
     }
   ],
   "awards": [

@@ -42,7 +42,7 @@ Research Experience
 Publications
 ------------
 
-* Joint first author on a study of image generation for visual reasoning. Under review at ICLR 2027.
+* Joint first author on a study of image generation for visual reasoning.
 {% for paper in site.publications reversed %}* {{ paper.authors | join: ', ' }}. [*{{ paper.title }}*]({{ paper.paperurl | default: paper.url | relative_url }}). {{ paper.venue }}, {{ paper.date | date: '%Y' }}.{% if paper.review_status %} {{ paper.review_status }}.{% endif %}
 {% endfor %}
 

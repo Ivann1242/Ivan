@@ -5,7 +5,6 @@ permalink: /publication/image-generation-visual-reasoning/
 date: 2026-11-25
 venue: arXiv preprint
 authors: ['Xueyang Yu*', 'Yifan Jing*', Taiming Lu, Linrong Cai, Zhipeng Cai, Yunyang Xiong, Gabriel Herbert Sarch, Zhuang Liu]
-review_status: Under review at ICLR 2027
 paperurl: 'https://arxiv.org/abs/2611.34935'
 resource_label: 'arXiv:2611.34935'
 excerpt: "We test whether a vision-language model answers a visual question more accurately when it can generate an image to help."

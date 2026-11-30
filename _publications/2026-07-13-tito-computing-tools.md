@@ -6,7 +6,6 @@ permalink: /publication/2026-07-13-tito-computing-tools
 excerpt: 'We developed SageMath algorithms to compare translation-invariant total orders and compute their joins.'
 date: 2026-07-13
 venue: 'arXiv preprint'
-review_status: 'Under review at FPSAC 2027'
 authors: [Yifan Jing, Emma Yicheng Lou, Shaotian Sun, Yuxuan Wu]
 paperurl: 'https://arxiv.org/abs/2607.11709'
 resource_label: 'arXiv:2607.11709'
