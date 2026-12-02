@@ -1,13 +1,13 @@
 ---
-title: "Can Image Generation Benefit Visual Reasoning?"
+title: "Can image generation help visual reasoning? An empirical study"
 category: manuscripts
 permalink: /publication/image-generation-visual-reasoning/
 date: 2026-11-25
 venue: arXiv preprint
 authors: ['Xueyang Yu*', 'Yifan Jing*', Taiming Lu, Linrong Cai, Zhipeng Cai, Yunyang Xiong, Gabriel Herbert Sarch, Zhuang Liu]
 paperurl: &paper 'https://arxiv.org/abs/2611.34935'
-thumbnail: /images/research/visual-reasoning-examples.webp
-thumbnail_alt: "Two examples from Figure 1. A generated image changes a blue kite to red and a yellow painted eye to white."
+thumbnail: /images/research/visual-reasoning-stool.png
+thumbnail_alt: "Asked the color of a blue stool, the model requests a zoomed-in view. The generated image shows a white stool, and the model answers white."
 resources:
   Paper: *paper
   Code: https://github.com/zlab-princeton/visual-reasoning
@@ -17,4 +17,4 @@ excerpt: "We test whether a vision-language model answers a visual question more
 
 We compare answers to the same visual questions with and without a generated image. Xueyang Yu and Yifan Jing contributed equally.
 
-The preprint is available on arXiv as [*Can image generation help visual reasoning? An empirical study*](https://arxiv.org/abs/2611.34935).
+[Read the preprint on arXiv](https://arxiv.org/abs/2611.34935).
