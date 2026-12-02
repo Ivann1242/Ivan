@@ -7,7 +7,13 @@ excerpt: 'We developed SageMath algorithms to compare translation-invariant tota
 date: 2026-07-13
 venue: 'arXiv preprint'
 authors: [Yifan Jing, Emma Yicheng Lou, Shaotian Sun, Yuxuan Wu]
-paperurl: 'https://arxiv.org/abs/2607.11709'
+paperurl: &paper 'https://arxiv.org/abs/2607.11709'
+thumbnail: /images/research/tito-join-compact.webp
+thumbnail_alt: "Teal and coral ribbons trace a cycle in a TITO join. Each turn adds six."
+resources:
+  Paper: *paper
+  Code: https://github.com/Ivann1242/TITO_Explore_package/tree/v0.1.2
+  Worked example: /portfolio/2025-tito/#worked-join
 resource_label: 'arXiv:2607.11709'
 citation: 'Yifan Jing, Emma Yicheng Lou, Shaotian Sun, Yuxuan Wu. (2026). &quot;Computing Tools for Translation-Invariant Total Orders.&quot; <i>arXiv preprint</i> arXiv:2607.11709.'
 ---

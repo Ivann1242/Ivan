@@ -1,0 +1,23 @@
+{% for entry in include.entries %}
+  <article class="publication-row">
+    <div class="publication-content">
+      {% if entry.thumbnail %}
+        <img class="publication-thumbnail" src="{{ entry.thumbnail | relative_url | escape }}" alt="{{ entry.thumbnail_alt | escape }}" decoding="async">
+      {% endif %}
+      <div class="publication-copy">
+        <p class="publication-meta">{{ entry.venue | escape }} · {% if entry.period %}{{ entry.period | escape }}{% else %}{{ entry.date | date: '%Y' }}{% endif %}{% if entry.review_status %} · {{ entry.review_status | escape }}{% endif %}</p>
+        <h3 class="work-title">{{ entry.title | escape }}</h3>
+        <p class="publication-authors">{{ entry.authors | join: ', ' | escape }}</p>
+        {% if entry.excerpt %}<div class="publication-summary">{{ entry.excerpt | markdownify }}</div>{% endif %}
+        <div class="publication-links">
+          {% for resource in entry.resources %}
+            <a href="{{ resource[1] | relative_url | escape }}" aria-label="{{ resource[0] | escape }} — {{ entry.title | escape }}">{{ resource[0] | escape }}</a>
+          {% else %}
+            {% assign source = entry.paperurl | default: entry.resource_url | default: entry.redirect_to %}
+            {% if source %}<a href="{{ source | relative_url | escape }}">{{ entry.resource_label | default: 'Read more' | escape }}</a>{% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </article>
+{% endfor %}
