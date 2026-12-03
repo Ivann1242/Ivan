@@ -37,7 +37,7 @@ redirect_from:
     <a class="text-link" href="{{ '/portfolio/' | relative_url }}">All projects <span aria-hidden="true">→</span></a>
   </header>
   {% assign featured = site.portfolio | where_exp: 'entry', 'entry.featured_order' | sort: 'featured_order' %}
-  {% include work-list.html entries=featured level=3 gallery=true featured=true %}
+  {% include featured-research.html entries=featured %}
 </section>
 
 <div class="home-notes">

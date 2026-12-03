@@ -1,0 +1,11 @@
+<div class="research-gallery research-gallery--featured">
+  {% for entry in include.entries %}
+    {% assign defer_image = true %}{% if forloop.first %}{% assign defer_image = false %}{% endif %}
+    <article class="work-row">
+      <a class="featured-project" href="{{ entry.url | relative_url }}" aria-labelledby="featured-{{ forloop.index }}">
+        {% include research-image.html visual=entry.visual defer=defer_image %}
+        <h3 class="work-title" id="featured-{{ forloop.index }}">{{ entry.short_title | default: entry.title | escape }}</h3>
+      </a>
+    </article>
+  {% endfor %}
+</div>
