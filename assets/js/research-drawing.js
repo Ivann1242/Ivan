@@ -244,7 +244,13 @@ function cambrian(ctx, progress, compact) {
   line(ctx, [[494,221],[494,249],[515,249]], '#966957', 2);
   polygon(ctx, [[515,245],[522,249],[515,253]], '#966957');
   label(ctx, '132', 533, 272, '60px '+fontFamily, purple);
-  label(ctx, 'c = s₁s₂', 477, 320, (compact ? '26px ' : '20px ')+fontFamily, muted);
+  const formulaSize = compact ? 26 : 20;
+  let formulaX = 477;
+  for (const [text, subscript] of [['c = s', false], ['1', true], ['s', false], ['2', true]]) {
+    const size = subscript ? formulaSize * .7 : formulaSize;
+    label(ctx, text, formulaX, 320 + (subscript ? size * .3 : 0), size + 'px ' + fontFamily, muted);
+    formulaX += ctx.measureText(text).width;
+  }
 }
 
 // Unwrap the minimum-weight lift 2 → 3 → 4 → 8. One full rotation advances
