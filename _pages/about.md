@@ -12,7 +12,6 @@ redirect_from:
     <p class="name-alias"><span lang="zh-Hans">敬益凡</span><span class="alias-divider" aria-hidden="true">/</span>Ivan Jing</p>
   </div>
   <div class="intro-copy">
-    <p class="intro-lead">{{ site.author.bio }}</p>
     <p>I’m a data science undergraduate at the <a href="https://umich.edu/">University of Michigan</a> and a research intern with <a href="https://liuzhuang13.github.io/">Zhuang Liu</a> at Princeton’s Z Lab.</p>
     <nav id="contact" class="contact-links" aria-label="Contact and profiles">
       <a href="mailto:{{ site.author.email }}">Email</a>

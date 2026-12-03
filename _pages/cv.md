@@ -10,8 +10,6 @@ redirect_from:
 
 [Download CV (PDF)]({{ '/files/Yifan_Jing_Research_Resume.pdf' | relative_url }}){: .text-link }
 
-{{ site.author.bio }}
-
 Education
 ---------
 
