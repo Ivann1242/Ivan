@@ -20,6 +20,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 from matplotlib.colors import LinearSegmentedColormap, to_rgb
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Rectangle
@@ -40,8 +41,10 @@ MODELS = [("mamba", "Mamba"), ("hybrid", "Hybrid"), ("tf_rope", "RoPE"),
           ("tf_learned", "Absolute"), ("tf_nope", "No positions")]
 ARCHITECTURES = [("Mamba", MAMBA, "o"), ("RoPE", ROTARY, "^"), ("Hybrid", HYBRID, "D")]
 SIZE = (4.8, 3.6)
+font_file = Path(__file__).resolve().parents[2] / "assets/fonts/HankenGrotesk.ttf"
+font_manager.fontManager.addfont(font_file)
 plt.rcParams.update({
-    "font.family": "sans-serif", "font.sans-serif": ["DejaVu Sans", "Arial"],
+    "font.family": "sans-serif", "font.sans-serif": ["Hanken Grotesk", "DejaVu Sans"],
     "font.size": 10.5, "text.color": INK, "axes.labelcolor": INK,
     "xtick.color": MUTED, "ytick.color": MUTED, "axes.edgecolor": RULE,
     "axes.spines.top": False, "axes.spines.right": False, "axes.spines.left": False,
@@ -160,7 +163,7 @@ def task_figure(size=SIZE):
         ax.add_patch(FancyBboxPatch((i - .40, -.245), .80, .49,
                                     boxstyle="round,pad=0.015,rounding_size=.07",
                                     lw=.85, fc=face, ec=edge))
-        ax.text(i, 0, token, va="center", ha="center", fontfamily="DejaVu Serif", fontsize=17, color=ink)
+        ax.text(i, 0, token, va="center", ha="center", fontsize=17, color=ink)
     return fig
 
 
@@ -204,7 +207,7 @@ def positions_figure(scores):
     columns = [(1, 31), (1, 32), (1, 33), (1, 96), (5, 32), (5, 96)]
     centers = [2.55, 3.55, 4.55, 5.55, 6.85, 7.85]
     for x, lab in [(4.05, "Gap of 1"), (7.35, "Gap of 5")]:
-        ax.text(x, 5.9, lab, ha="center", fontsize=12, fontweight="bold")
+        ax.text(x, 5.9, lab, ha="center", fontsize=12)
     ax.hlines([5.55, 5.55], [2.1, 6.4], [6.0, 8.29], colors=RULE, lw=1)
     ax.text(.08, 5.02, "Length", color=MUTED, fontsize=10)
     for x, (_, length) in zip(centers, columns):
@@ -236,7 +239,6 @@ def curve_figure(series, training=False, delay=False):
         ax.axvline(32, color="#7c8b93", ls=(0, (2, 3)), lw=1)
         for tick in ax.get_xticklabels():
             if tick.get_text() == "32":
-                tick.set_weight("bold")
                 tick.set_color(INK)
     if delay:
         ax.axhline(6.25, color=MUTED, ls=(0, (4, 3)), lw=1)

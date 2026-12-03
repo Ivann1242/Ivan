@@ -6,9 +6,7 @@ export const compactHeight = 500;
 const TAU = Math.PI * 2;
 const ink = '#1c3148';
 const muted = '#486075';
-const serif = 'Georgia, "Times New Roman", serif';
-const sans = '"Helvetica Neue", Arial, sans-serif';
-const mono = 'Menlo, Consolas, monospace';
+const fontFamily = '"Hanken Grotesk", Arial, sans-serif';
 
 function line(ctx, points, color, width = 1, dash = []) {
   ctx.beginPath();
@@ -113,28 +111,28 @@ function quantum(ctx, eta, compact) {
   dot(ctx, ...pin, 8, 'white');
   dot(ctx, ...pin, 5, '#b44228');
   if (compact) {
-    label(ctx, 'Coefficient gap', 52, -3, '28px ' + sans, muted);
-    label(ctx, '+' + coefficientGap(eta).toFixed(2), 282, 1, '47px ' + serif, '#113767');
-    label(ctx, 'ε = 0.10', 665, -3, '25px ' + mono, muted, 'right');
+    label(ctx, 'Coefficient gap', 52, -3, '28px ' + fontFamily, muted);
+    label(ctx, '+' + coefficientGap(eta).toFixed(2), 282, 1, '47px ' + fontFamily, '#113767');
+    label(ctx, 'ε = 0.10', 665, -3, '25px ' + fontFamily, muted, 'right');
   } else {
-    label(ctx, 'Coefficient gap', 472, 63, '21px ' + sans, muted);
-    label(ctx, '+' + coefficientGap(eta).toFixed(2), 467, 122, '54px ' + serif, '#113767');
-    label(ctx, 'at ε = 0.10', 474, 149, '19px ' + mono, muted);
+    label(ctx, 'Coefficient gap', 472, 63, '21px ' + fontFamily, muted);
+    label(ctx, '+' + coefficientGap(eta).toFixed(2), 467, 122, '54px ' + fontFamily, '#113767');
+    label(ctx, 'at ε = 0.10', 474, 149, '19px ' + fontFamily, muted);
   }
 
   line(ctx, [quantumPoint(.05, .1), quantumPoint(.5, .1)], '#788da3', 1.2);
   for (const error of compact ? [.1, .3, .5] : [.1, .2, .3, .4, .5]) {
     const [x, y] = quantumPoint(error, .1);
     line(ctx, [[x,y],[x,y+6]], '#788da3', 1);
-    label(ctx, error.toFixed(1), x, y + (compact ? 36 : 29), (compact ? '25px ' : '17px ') + mono, muted, 'center');
+    label(ctx, error.toFixed(1), x, y + (compact ? 36 : 29), (compact ? '25px ' : '17px ') + fontFamily, muted, 'center');
   }
-  label(ctx, 'Error probability ε', 309, 404, (compact ? '27px ' : '21px ') + sans, ink, 'center');
+  label(ctx, 'Error probability ε', 309, 404, (compact ? '27px ' : '21px ') + fontFamily, ink, 'center');
   for (const layer of [.1, .5, .9]) {
     const [x, y] = quantumPoint(.5, layer);
-    label(ctx, layer.toFixed(1), x + 9, y - 1, (compact ? '23px ' : '16px ') + mono, muted);
+    label(ctx, layer.toFixed(1), x + 9, y - 1, (compact ? '23px ' : '16px ') + fontFamily, muted);
   }
   const [endX, endY] = quantumPoint(.5,.9);
-  label(ctx, 'η', endX + 15, endY - 27, 'italic 25px ' + serif, blue);
+  label(ctx, 'η', endX + 15, endY - 27, 'italic 25px ' + fontFamily, blue);
 }
 
 // Adjacent chambers around the A₂ Coxeter arrangement, beginning just above
@@ -205,7 +203,7 @@ function cambrian(ctx, progress, compact) {
     ctx.restore();
     if (i !== 1) line(ctx, [[centerX,centerY],polar(start,radius)], '#58577e', 1.35);
     const [x,y] = polar(mid, radius + (compact ? 37 : 26));
-    label(ctx, chambers[i], x, y + 6, (lit ? 'bold ' : '')+(compact ? '27px ' : '19px ')+mono,
+    label(ctx, chambers[i], x, y + 6, (lit ? 'bold ' : '')+(compact ? '27px ' : '19px ')+fontFamily,
       lit ? '#533f85' : muted, 'center');
   }
   fanArc(ctx, radius, 0, TAU, '#686b8d', 1.1);
@@ -237,16 +235,16 @@ function cambrian(ctx, progress, compact) {
   dot(ctx,x,y,5.6,'#b44f36');
   dot(ctx,centerX,centerY,4,'#444763');
   if (compact) {
-    label(ctx, 'Cambrian', 474, 110, '28px '+sans, muted);
-    label(ctx, 'projection', 474, 144, '28px '+sans, muted);
+    label(ctx, 'Cambrian', 474, 110, '28px '+fontFamily, muted);
+    label(ctx, 'projection', 474, 144, '28px '+fontFamily, muted);
   } else {
-    label(ctx, 'Cambrian projection', 475, 139, '21px '+sans, muted);
+    label(ctx, 'Cambrian projection', 475, 139, '21px '+fontFamily, muted);
   }
-  label(ctx, '312', 477, 204, '58px '+serif, '#605770');
+  label(ctx, '312', 477, 204, '58px '+fontFamily, '#605770');
   line(ctx, [[494,221],[494,249],[515,249]], '#966957', 2);
   polygon(ctx, [[515,245],[522,249],[515,253]], '#966957');
-  label(ctx, '132', 533, 272, '60px '+serif, purple);
-  label(ctx, 'c = s₁s₂', 477, 320, (compact ? '26px ' : '20px ')+mono, muted);
+  label(ctx, '132', 533, 272, '60px '+fontFamily, purple);
+  label(ctx, 'c = s₁s₂', 477, 320, (compact ? '26px ' : '20px ')+fontFamily, muted);
 }
 
 // Unwrap the minimum-weight lift 2 → 3 → 4 → 8. One full rotation advances
@@ -306,27 +304,27 @@ function tito(ctx, cycle, compact) {
         strand < -.45 ? 1.45 : .72);
     }
   }
-  label(ctx, 'One turn', 50, 65, (compact ? '28px ' : '21px ')+sans, muted);
-  label(ctx, '+'+period, 47, 122, '56px '+serif, '#1a5955');
+  label(ctx, 'One turn', 50, 65, (compact ? '28px ' : '21px ')+fontFamily, muted);
+  label(ctx, '+'+period, 47, 122, '56px '+fontFamily, '#1a5955');
   // Color encodes the contributing input order, not the magnitude of a weight.
   for (const [index,key] of ['A','B'].entries()) {
     const lx = 415+index*140;
     line(ctx,[[lx,63],[lx+20,63]],key==='A'?'#277f76':'#ba735f',3.1);
-    label(ctx,'Input '+key,lx+28,69,(compact ? '25px ' : '19px ')+sans,muted);
+    label(ctx,'Input '+key,lx+28,69,(compact ? '25px ' : '19px ')+fontFamily,muted);
   }
   for (let lap=0; lap<=2; lap++) {
     const [x,y]=helix(lap);
     line(ctx,[[x,y+4],[x,y+23],[x+11,y+31]],'#738d8a',1.15);
     dot(ctx,x,y,6.7,'#fff');
     dot(ctx,x,y,4.1,'#205e58');
-    label(ctx,String(cycle[0].source+period*lap),x+14,y+44,(compact ? '30px ' : '23px ')+mono,'#244e4d');
+    label(ctx,String(cycle[0].source+period*lap),x+14,y+44,(compact ? '30px ' : '23px ')+fontFamily,'#244e4d');
   }
   for (let j=1; j<starts.length; j++) {
     const [x,y] = helix(starts[j],-.49);
     const labelX = j === 1 ? 94 : 77;
     line(ctx,[[x,y],[labelX+17,y-3],[labelX+6,y-3]],'#738d89',1.2);
     dot(ctx,x,y,3.1,'#fff');
-    label(ctx,String(cycle[j].source),labelX,y+3,(compact ? '23px ' : '17px ')+mono,muted,'right');
+    label(ctx,String(cycle[j].source),labelX,y+3,(compact ? '23px ' : '17px ')+fontFamily,muted,'right');
   }
   const [endX, endY] = helix(1);
   dot(ctx, endX, endY, 8.2, 'white');

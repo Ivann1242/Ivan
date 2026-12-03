@@ -1,11 +1,16 @@
 // Run with Node 22 and @napi-rs/canvas available. The browser uses the same
 // drawing functions, so the first interaction never switches illustration styles.
+import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { readFile, writeFile } from 'node:fs/promises';
 import { compactHeight, drawResearchFigure, figureWidth, figureHeight } from '../assets/js/research-drawing.js';
 
 const require = createRequire(import.meta.url);
-const { createCanvas } = require('@napi-rs/canvas');
+const { createCanvas, GlobalFonts } = require('@napi-rs/canvas');
+for (const file of ['HankenGrotesk.ttf', 'HankenGrotesk-Italic.ttf']) {
+  const path = fileURLToPath(new URL('../assets/fonts/' + file, import.meta.url));
+  if (!GlobalFonts.registerFromPath(path, 'Hanken Grotesk')) throw new Error('Cannot load ' + path);
+}
 const artwork = new URL('../images/research/', import.meta.url);
 const example = JSON.parse(await readFile(new URL('../_data/tito_join.json', import.meta.url)));
 

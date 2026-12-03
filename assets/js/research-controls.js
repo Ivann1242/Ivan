@@ -131,6 +131,8 @@ for (const figure of document.querySelectorAll('[data-study]')) {
     }
     canvas.hidden = false;
   }
+  Promise.all(['normal', 'italic'].map(style => document.fonts.load(style + ' 16px "Hanken Grotesk"')))
+    .then(() => { if (!canvas.hidden) render(current); });
   // The responsive poster remains in place until the reader uses a control.
   if ('ResizeObserver' in window) {
     new ResizeObserver(() => { if (!canvas.hidden) render(current); }).observe(board);
