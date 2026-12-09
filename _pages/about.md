@@ -35,7 +35,7 @@ redirect_from:
     <h2 id="news">Selected research</h2>
     <a class="text-link" href="{{ '/portfolio/' | relative_url }}">All projects <span aria-hidden="true">→</span></a>
   </header>
-  {% assign featured = site.portfolio | where_exp: 'entry', 'entry.featured_order' | sort: 'featured_order' %}
+  {% assign featured = site.portfolio | concat: site.publications | where_exp: 'entry', 'entry.featured_order' | sort: 'featured_order' %}
   {% include featured-research.html entries=featured %}
 </section>
 

@@ -2,6 +2,7 @@
 title: "Terminal Bench Science"
 topic: AI evaluation
 featured_order: 2
+featured_logo: /images/research/tb-science-logo-light-bold.webp
 visual:
   image: cambrian
   height: 648

@@ -2,10 +2,30 @@
   {% for entry in include.entries %}
     {% assign defer_image = true %}{% if forloop.first %}{% assign defer_image = false %}{% endif %}
     <article class="work-row">
+      {% if entry.featured_video %}
+      <div class="featured-project">
+        <video class="featured-video" width="960" height="640" muted loop playsinline controls preload="metadata"
+               poster="{{ entry.featured_poster | relative_url }}" aria-label="The generated image changes the colors of the flag.">
+          <source src="{{ entry.featured_video | relative_url }}" type="video/mp4">
+        </video>
+        <h3 class="work-title"><a href="{{ entry.paperurl | escape }}">{{ entry.title | escape }}</a></h3>
+      </div>
+      {% else %}
       <a class="featured-project" href="{{ entry.url | relative_url }}" aria-labelledby="featured-{{ forloop.index }}">
-        {% include research-image.html visual=entry.visual defer=defer_image %}
+        {% if entry.featured_logo %}
+          <picture class="featured-logo"><img src="{{ entry.featured_logo | relative_url }}" alt="" decoding="async"></picture>
+        {% else %}
+          {% include research-image.html visual=entry.visual defer=defer_image %}
+        {% endif %}
         <h3 class="work-title" id="featured-{{ forloop.index }}">{{ entry.short_title | default: entry.title | escape }}</h3>
       </a>
+      {% endif %}
     </article>
   {% endfor %}
 </div>
+<script type="module">
+  const preview = document.querySelector('.featured-video');
+  if (preview && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    preview.play().catch(() => {});
+  }
+</script>

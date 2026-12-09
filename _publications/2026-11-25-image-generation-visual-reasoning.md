@@ -6,6 +6,9 @@ date: 2026-11-25
 venue: arXiv preprint
 authors: ['Xueyang Yu*', 'Yifan Jing*', Taiming Lu, Linrong Cai, Zhipeng Cai, Yunyang Xiong, Gabriel Herbert Sarch, Zhuang Liu]
 paperurl: &paper 'https://arxiv.org/abs/2611.34935'
+featured_order: 1
+featured_video: /images/research/visual-reasoning.mp4
+featured_poster: /images/research/visual-reasoning-poster.webp
 thumbnail: /images/research/visual-reasoning-stool.png
 thumbnail_alt: "Asked the color of a blue stool, the model requests a zoomed-in view. The generated image shows a white stool, and the model answers white."
 resources:

@@ -5,7 +5,7 @@ format: blog
 byline: Yifan Jing
 article_date: 2025-12-22
 topic: Sequence models
-featured_order: 1
+featured_order: 3
 visual:
   image: recall-study-cover
   height: 600
