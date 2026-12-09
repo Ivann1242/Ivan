@@ -360,11 +360,12 @@ html {
 .featured-project:hover .work-title, .featured-project:focus-visible .work-title { text-decoration: underline; }
 .featured-project .featured-video { width: 100%; height: auto; object-fit: contain; }
 .featured-project .featured-logo { padding: 8%; background: white; box-sizing: border-box; }
+.featured-project .work-title { text-align: center; }
 .featured-project .work-title a { display: inline; }
 .featured-project picture, .featured-project .featured-video { display: block; aspect-ratio: 5 / 3; }
 .featured-project img { display: block; width: 100%; height: 100%; object-fit: contain; }
 @media (min-width: 40rem) and (max-width: 63.99rem) {
-  .featured-project { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 2rem; padding-block: 1rem; }
+  .featured-project { max-width: 27rem; margin-inline: auto; padding-block: 1rem; }
 }
 .research-gallery .work-row { padding: 0; min-width: 0; }
 .research-gallery .work-row + .work-row { border: 0; }
