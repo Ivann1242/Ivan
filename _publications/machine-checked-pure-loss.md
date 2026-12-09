@@ -1,5 +1,5 @@
 ---
-title: "Machine-checked finite-blocklength limits of the pure-loss bosonic channel"
+title: "Machine-checked finite-blocklength limits of the pure-loss bosonic channel: Second-order asymptotics of the pure-loss bosonic channel under a photon-number cutoff"
 category: in_preparation
 period: '2026'
 venue: Manuscript (PDF)
