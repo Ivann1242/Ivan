@@ -4,7 +4,7 @@
     <article class="work-row">
       {% if entry.featured_video %}
       <div class="featured-project">
-        <video class="featured-video" width="960" height="640" muted loop playsinline controls preload="metadata"
+        <video class="featured-video" width="960" height="640" muted playsinline controls preload="metadata"
                poster="{{ entry.featured_poster | relative_url }}" aria-label="The generated image changes the colors of the flag.">
           <source src="{{ entry.featured_video | relative_url }}" type="video/mp4">
         </video>
