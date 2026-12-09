@@ -254,13 +254,31 @@ html {
 }
 .intro-copy p + p { margin-top: .75rem; text-wrap: pretty; }
 .intro-copy p a, .home-notes p a, .honors a, .prose a, .work-summary a { text-decoration-color: var(--accent); }
+@font-face {
+  font-family: "Profile brands";
+  src: url("../webfonts/fa-brands-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Profile envelope";
+  src: url("../webfonts/fa-regular-400.woff2") format("woff2");
+  unicode-range: U+F0E0;
+}
 .contact-links {
-  gap: .4rem 1.25rem;
+  gap: .25rem;
   margin-top: 1.05rem;
   color: var(--accent);
   font-weight: 550;
   font-size: .93rem;
 }
+.contact-links .contact-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  font: 400 1.25rem/1 "Profile envelope", "Profile brands";
+}
+.contact-links .contact-icon + a:last-child { margin-inline-start: .5rem; }
 .file-type { font-size: .82em; font-weight: 400; }
 .portrait {
   grid-area: portrait;

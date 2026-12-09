@@ -14,10 +14,11 @@ redirect_from:
   <div class="intro-copy">
     <p>I’m a data science undergraduate at the <a href="https://umich.edu/">University of Michigan</a> and a research intern with <a href="https://liuzhuang13.github.io/">Zhuang Liu</a> at Princeton’s Z Lab.</p>
     <nav id="contact" class="contact-links" aria-label="Contact and profiles">
-      <a href="mailto:{{ site.author.email }}">Email</a>
-      {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>{% endif %}
-      {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
-      {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>{% endif %}
+      <a href="mailto:{{ site.author.email }}" class="contact-icon" aria-label="Email" title="Email"><span aria-hidden="true">&#xf0e0;</span></a>
+      {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar | escape }}" class="contact-icon" aria-label="Google Scholar" title="Google Scholar"><span aria-hidden="true">&#xe63b;</span></a>{% endif %}
+      {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}" class="contact-icon" aria-label="GitHub" title="GitHub"><span aria-hidden="true">&#xf09b;</span></a>{% endif %}
+      {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" class="contact-icon" aria-label="LinkedIn" title="LinkedIn"><span aria-hidden="true">&#xf08c;</span></a>{% endif %}
+      {% if site.author.twitter %}<a href="https://x.com/{{ site.author.twitter | escape }}" class="contact-icon" aria-label="X" title="X"><span aria-hidden="true">&#xe61b;</span></a>{% endif %}
       <a href="{{ '/files/Yifan_Jing_Research_Resume.pdf' | relative_url }}">CV <span class="file-type">(PDF)</span></a>
     </nav>
   </div>
